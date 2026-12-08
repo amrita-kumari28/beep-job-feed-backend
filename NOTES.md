@@ -6,4 +6,4 @@
 - Added a dependency-free WSGI JSON endpoint and separate regression tests.
 - Dropped the Flask approach after installation was unavailable in the test environment.
 - Original tests and fictional dataset remain unchanged.
-- Public hosting has not been verified; the local API is tested.
+- Deployed on Render and manually verified seven live API responses; free hosting may have cold-start delays.
