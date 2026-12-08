@@ -1,0 +1,9 @@
+- City aliases failed for mixed-case input; lookup now ignores case.
+- Experience ranges used the last number; now they use the minimum.
+- Duplicate keys were case-sensitive; now company, title and normalized city form the key.
+- Kept the first duplicate, as in the starter; URL tracking parameters do not affect identity.
+- Added case-insensitive search, optional fresher filtering and newest-first ordering.
+- Added a dependency-free WSGI JSON endpoint and separate regression tests.
+- Dropped the Flask approach after installation was unavailable in the test environment.
+- Original tests and fictional dataset remain unchanged.
+- Public hosting has not been verified; the local API is tested.
