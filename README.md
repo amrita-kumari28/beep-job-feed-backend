@@ -30,6 +30,18 @@ No matches return `200` with `[]`. Invalid boolean values return `400`; unknown 
 
 The core functions remain independent of HTTP. Duplicate identity is company + title + normalized city, retaining the first occurrence as in the starter. Search does not mutate input. Sorting uses the dataset's ISO date strings. The standard-library WSGI server is suitable for this local demo, not production traffic. Data is fictional; no external services are contacted.
 
-## Deployment (optional)
+## Live Deployment
 
-For a Render Python web service, connect the public repository, use `pip install -r requirements.txt` as build command and `gunicorn app:application --bind 0.0.0.0:$PORT` as start command. Gunicorn is optional for local use; hosted deployment has not been verified.
+The backend is deployed on Render.
+
+- Base URL: https://beep-job-feed-backend-s2wn.onrender.com
+- Fresher feed: https://beep-job-feed-backend-s2wn.onrender.com/jobs
+- Example search: https://beep-job-feed-backend-s2wn.onrender.com/jobs?city=Pune&q=analyst
+
+### Deployment Limitation
+
+The application uses Render's free instance, which spins down during inactivity. The first request after inactivity may take 50 seconds or more.
+
+### Test Results
+
+All six local tests passed, including the three original tests, which remain unchanged. Hidden evaluation tests have not been run.
